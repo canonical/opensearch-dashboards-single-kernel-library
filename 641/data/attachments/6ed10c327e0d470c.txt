@@ -1,0 +1,442 @@
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:425 Cutting all units from network...
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:449 Cutting unit opensearch-dashboards/0 from network...
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:449 Cutting unit opensearch-dashboards/1 from network...
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:458 Waiting until units ['opensearch-dashboards/0', 'opensearch-dashboards/1'] are not reachable
+[31m[1mERROR   [0m tests.integration.ha.helpers:helpers.py:56 timed out
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:465 Waiting until unit ['opensearch-dashboards/0', 'opensearch-dashboards/1'] are 'lost'
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:475 Checking lack of Dashboard access...
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.162:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.162:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.162:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.162:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.162:22]
+[32mINFO    [0m tests.integration.helpers:helpers.py:537 Couldn't retrieve host certificate for unit <Unit entity_id="opensearch-dashboards/0">
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.110:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.110:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.110:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.110:22]
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:585 SCP failed: ERROR cannot connect to any address: [10.55.29.110:22]
+[32mINFO    [0m tests.integration.helpers:helpers.py:537 Couldn't retrieve host certificate for unit <Unit entity_id="opensearch-dashboards/1">
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:478 Restoring network...
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:492 Waiting until units ['opensearch-dashboards/0', 'opensearch-dashboards/1'] are reachable again
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  self-signed-certificates/0 [idle] active: 
+  opensearch/0 [idle] active: 
+  opensearch/1 [idle] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [idle] active: 
+  opensearch-dashboards/1 [idle] active: 
+[32mINFO    [0m integration.ha.test_network_cut:test_network_cut.py:513 Checking Dashboard access...
+[33mWARNING [0m tests.integration.helpers:helpers.py:784 Couldn't retrieve IP address via network-get: None
+[32mINFO    [0m tests.integration.helpers:helpers.py:793 Could not retrieve bind address. Interface info is:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+19: eth0@if20: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 00:16:3e:4a:88:4b brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet 10.55.29.162/24 metric 100 brd 10.55.29.255 scope global dynamic eth0
+       valid_lft 2662sec preferred_lft 2662sec
+    inet6 fe80::216:3eff:fe4a:884b/64 scope link 
+       valid_lft forever preferred_lft forever
+
+[31m[1mERROR   [0m tests.integration.helpers:helpers.py:507 No hostname provided for opensearch-dashboards/0, can't check connection.
+[32mINFO    [0m tests.integration.helpers:helpers.py:510 Attempting to login to 10.55.29.162:5601 with password p6WszYyTpJuRDE1ifgbFgSiHxqha9mFI and path: 
+[32mINFO    [0m tests.integration.helpers:helpers.py:413 Sending external request to https://10.55.29.162:5601/auth/login
+[32mINFO    [0m tests.integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.55.29.162:5601/auth/login
+[32mINFO    [0m tests.integration.helpers:helpers.py:510 Attempting to login to 10.55.29.110:5601 with password p6WszYyTpJuRDE1ifgbFgSiHxqha9mFI and path: 
+[32mINFO    [0m tests.integration.helpers:helpers.py:413 Sending external request to https://10.55.29.110:5601/auth/login
+[32mINFO    [0m tests.integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.55.29.110:5601/auth/login
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.29   unsupported  03:10:47Z
+
+App                       Version  Status  Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active      2  opensearch                2/edge    427  no       
+opensearch-dashboards     2.19.6   active      2  opensearch-dashboards                 0  no       
+self-signed-certificates           active      1  self-signed-certificates  1/stable  710  no       
+
+Unit                         Workload  Agent  Machine  Public address  Ports     Message
+opensearch-dashboards/0*     active    idle   3        10.55.29.162    5601/tcp  
+opensearch-dashboards/1      active    idle   4        10.55.29.110    5601/tcp  
+opensearch/0*                active    idle   0        10.55.29.188    9200/tcp  
+opensearch/1                 active    idle   1        10.55.29.232    9200/tcp  
+self-signed-certificates/0*  active    idle   2        10.55.29.216              
+
+Machine  State    Address       Inst id        Base          AZ                                  Message
+0        started  10.55.29.188  juju-aa69b1-0  ubuntu@24.04  amd64-noble-large-ps5-offbqx3tp1bw  Running
+1        started  10.55.29.232  juju-aa69b1-1  ubuntu@24.04  amd64-noble-large-ps5-offbqx3tp1bw  Running
+2        started  10.55.29.216  juju-aa69b1-2  ubuntu@24.04  amd64-noble-large-ps5-offbqx3tp1bw  Running
+3        started  10.55.29.162  juju-aa69b1-3  ubuntu@24.04  amd64-noble-large-ps5-offbqx3tp1bw  Running
+4        started  10.55.29.110  juju-aa69b1-4  ubuntu@24.04  amd64-noble-large-ps5-offbqx3tp1bw  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:27:52 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 02:27:52 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:27:56 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:27:56 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:28:06 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:28:06 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:28:17 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:28:17 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:28:22 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:28:22 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-1: 02:32:22 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:22 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:26 ERROR unit.opensearch/1.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:27 ERROR unit.opensearch/1.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:30 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:30 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:34 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:35 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:38 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:39 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:42 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:43 ERROR unit.opensearch/1.juju-log upgrade-version-a:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:46 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:47 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:50 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:50 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:53 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:32:54 ERROR unit.opensearch/1.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.55.29.232:9200 and alternative_hosts: [] not reachable.'
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: codec.ReadHeader error: receiving message: read tcp 10.55.29.130:59292->10.55.29.132:17070: read: connection timed out
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:38:26 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:38:30 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:38:34 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:38:39 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:38:46 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:38:53 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:39:02 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:39:13 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:39:28 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:39:43 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:40:04 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:40:24 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:40:51 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:14 ERROR juju.worker.dependency "log-sender" manifold worker returned unexpected error: sending log message: set tcp 10.55.29.15:51440: use of closed network connection
+read tcp 10.55.29.15:51440->10.55.29.132:17070: read: connection timed out
+machine-4: 02:43:19 ERROR juju.worker.dependency "log-sender" manifold worker returned unexpected error: logsender dial failed: cannot connect to /logsink: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 02:43:26 ERROR juju.worker.dependency "log-sender" manifold worker returned unexpected error: logsender dial failed: cannot connect to /logsink: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 02:43:33 ERROR juju.worker.dependency "log-sender" manifold worker returned unexpected error: logsender dial failed: cannot connect to /logsink: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 02:43:40 ERROR juju.worker.dependency "log-sender" manifold worker returned unexpected error: logsender dial failed: cannot connect to /logsink: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: codec.ReadHeader error: receiving message: read tcp 10.55.29.15:51434->10.55.29.132:17070: read: no route to host
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:43 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:43:49 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-4: 02:43:56 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-4: 02:44:03 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-4: 02:44:12 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-4: 02:44:20 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:26 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 02:45:29 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:45:33 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:34 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-4: 02:45:38 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:45:38 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:45:42 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:45:43 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:45:47 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:45:50 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:45:52 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:45:57 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:45:58 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:46:05 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:46:07 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:46:14 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:46:18 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:46:25 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:46:31 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:46:40 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:46:47 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:46:56 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:47:06 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:47:13 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:47:28 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:47:36 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:47:52 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:48:05 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:48:24 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:48:40 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:49:02 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:49:16 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:49:44 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:50:01 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:50:36 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:51:01 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:51:41 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:52:05 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:52:55 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-4: 02:53:31 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 02:54:22 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: network is unreachable
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: codec.ReadHeader error: receiving message: read tcp 10.55.29.162:47738->10.55.29.132:17070: read: connection timed out
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:23 ERROR juju.api.watcher error trying to stop watcher: connection is shutdown before send: connection is shut down
+machine-3: 03:00:29 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:00:30 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-3: 03:00:36 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:00:37 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 03:00:43 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-3: 03:00:43 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:00:49 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-3: 03:00:51 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:00:55 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-3: 03:01:00 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:01:04 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-3: 03:01:10 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:01:16 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:01:22 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:01:30 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:01:34 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 03:01:46 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:01:47 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 03:02:03 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:02:05 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 03:02:26 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:02:28 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-3: 03:02:52 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:02:53 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:03:19 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:03:22 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-4: 03:03:54 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:03:56 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-3: 03:04:35 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:04:36 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: unable to connect to API: dial tcp 10.55.29.132:17070: connect: no route to host
+machine-4: 03:05:23 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:05:24 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:06:18 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:06:22 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:07:25 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+machine-3: 03:07:25 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-3: 03:08:41 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-3" cannot open api: api connection dial timed out
+machine-4: 03:08:51 ERROR juju.worker.dependency "api-caller" manifold worker returned unexpected error: [8c508d] "machine-4" cannot open api: api connection dial timed out
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
