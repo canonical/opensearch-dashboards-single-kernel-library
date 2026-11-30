@@ -1,0 +1,36 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region  Version  SLA          Timestamp
+testing  concierge-lxd  uk8s/default  3.6.29   unsupported  02:12:43Z
+
+App                        Version  Status   Scale  Charm                      Channel   Rev  Address         Exposed  Message
+application                         unknown      1  application                            0  10.152.183.49   no       
+opensearch                          active       3  opensearch-k8s             2/edge     74  10.152.183.182  no       
+opensearch-dashboards-k8s  2.19.6   blocked      3  opensearch-dashboards-k8s              0  10.152.183.192  no       Ingress relation missing
+self-signed-certificates            active       1  self-signed-certificates   1/stable  585  10.152.183.46   no       
+
+Unit                          Workload     Agent      Address     Ports  Message
+application/0*                unknown      idle       10.1.0.161         
+opensearch-dashboards-k8s/0   blocked      idle       10.1.0.45          Ingress relation missing. Run `status-detail`: 1 action required; 1 additional statuses.
+opensearch-dashboards-k8s/1   blocked      idle       10.1.0.155         Ingress relation missing. Run `status-detail`: 1 action required; 1 additional statuses.
+opensearch-dashboards-k8s/2*  blocked      idle       10.1.0.190         Ingress relation missing. Run `status-detail`: 1 action required; 1 additional statuses.
+opensearch/0*                 maintenance  executing  10.1.0.133         New index .opensearch-dashboards requested on client relation 9
+opensearch/1                  active       executing  10.1.0.209         
+opensearch/2                  active       executing  10.1.0.58          
+self-signed-certificates/0*   active       idle       10.1.0.101         
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+unit-opensearch-0: 01:56:29 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-1: 01:56:29 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-2: 01:56:29 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-dashboards-k8s-2: 01:56:49 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-dashboards-k8s-0: 01:56:49 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-dashboards-k8s-1: 01:56:49 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-1: 01:59:38 ERROR unit.opensearch/1.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-2: 01:59:39 ERROR unit.opensearch/2.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-0: 02:11:46 ERROR unit.opensearch/0.juju-log opensearch-client:9: Failed to update relation version info: Command failed: /usr/share/opensearch/bin/opensearch
+stdout=
+stderr=timed out waiting for change 196 (31 seconds)
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...

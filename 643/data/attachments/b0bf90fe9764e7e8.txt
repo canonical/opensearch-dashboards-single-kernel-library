@@ -1,0 +1,45 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.29   unsupported  02:14:42Z
+
+App                       Version  Status   Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active       3  opensearch                2/edge    426  no       
+opensearch-dashboards     2.19.6   blocked      3  opensearch-dashboards                 0  no       OpenSearch connection is missing
+self-signed-certificates           active       1  self-signed-certificates  1/stable  585  no       
+
+Unit                         Workload  Agent      Machine  Public address  Ports     Message
+opensearch-dashboards/0*     blocked   idle       4        10.40.246.138   5601/tcp  OpenSearch connection is missing
+opensearch-dashboards/1      blocked   idle       5        10.40.246.144   5601/tcp  OpenSearch connection is missing
+opensearch-dashboards/2      blocked   idle       6        10.40.246.229   5601/tcp  OpenSearch connection is missing
+opensearch/0*                waiting   executing  0        10.40.246.104             Waiting for OpenSearch to start...
+opensearch/1                 waiting   executing  1        10.40.246.34              Requesting lock on operation: start
+opensearch/2                 waiting   executing  2        10.40.246.35              Requesting lock on operation: start
+self-signed-certificates/0*  active    idle       3        10.40.246.65              
+
+Machine  State    Address        Inst id        Base          AZ                                  Message
+0        started  10.40.246.104  juju-cdce4a-0  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+1        started  10.40.246.34   juju-cdce4a-1  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+2        started  10.40.246.35   juju-cdce4a-2  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+3        started  10.40.246.65   juju-cdce4a-3  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+4        started  10.40.246.138  juju-cdce4a-4  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+5        started  10.40.246.144  juju-cdce4a-5  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+6        started  10.40.246.229  juju-cdce4a-6  ubuntu@24.04  arm64-noble-large-ps7-fzt0e4vg0mkf  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:04:49 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:05:04 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:05:04 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:05:12 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:05:12 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:05:20 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:05:20 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:06:05 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:06:05 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:06:15 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:06:15 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:06:35 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:06:35 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
