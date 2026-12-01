@@ -1,0 +1,78 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.29   unsupported  02:24:48Z
+
+App                       Version  Status   Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active       3  opensearch                2/edge    430  no       
+opensearch-dashboards     2.19.6   blocked      3  opensearch-dashboards                 0  no       OpenSearch connection is missing
+self-signed-certificates           active       1  self-signed-certificates  1/stable  729  no       
+
+Unit                         Workload  Agent      Machine  Public address  Ports     Message
+opensearch-dashboards/0*     blocked   idle       4        10.208.193.171  5601/tcp  OpenSearch connection is missing
+opensearch-dashboards/1      blocked   idle       5        10.208.193.244  5601/tcp  OpenSearch connection is missing
+opensearch-dashboards/2      blocked   idle       6        10.208.193.87   5601/tcp  OpenSearch connection is missing
+opensearch/0*                active    executing  0        10.208.193.77   9200/tcp  
+opensearch/1                 active    executing  1        10.208.193.215  9200/tcp  
+opensearch/2                 active    executing  2        10.208.193.167  9200/tcp  
+self-signed-certificates/0*  active    idle       3        10.208.193.159            
+
+Machine  State    Address         Inst id        Base          AZ                                  Message
+0        started  10.208.193.77   juju-feabdf-0  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+1        started  10.208.193.215  juju-feabdf-1  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+2        started  10.208.193.167  juju-feabdf-2  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+3        started  10.208.193.159  juju-feabdf-3  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+4        started  10.208.193.171  juju-feabdf-4  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+5        started  10.208.193.244  juju-feabdf-5  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+6        started  10.208.193.87   juju-feabdf-6  ubuntu@24.04  arm64-noble-large-ps7-ytxbuvadvpdm  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:11:35 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 02:11:35 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:12:00 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:12:00 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:12:00 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:12:00 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:12:16 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:12:16 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:13:55 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:13:55 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:14:05 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:14:05 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:14:15 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:14:15 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-2: 02:20:54 ERROR unit.opensearch/2.juju-log upgrade-version-a:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:20:56 ERROR unit.opensearch/2.juju-log upgrade-version-a:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:03 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:05 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:13 ERROR unit.opensearch/2.juju-log opensearch-peers:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:16 ERROR unit.opensearch/2.juju-log opensearch-peers:0: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:24 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:26 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:33 ERROR unit.opensearch/2.juju-log status-peers:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:35 ERROR unit.opensearch/2.juju-log status-peers:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:42 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:43 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:50 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:52 ERROR unit.opensearch/2.juju-log node-lock-fallback:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:57 ERROR unit.opensearch/2.juju-log status-peers:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:59 ERROR unit.opensearch/2.juju-log status-peers:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.208.193.167:9200 and alternative_hosts: [] not reachable.'
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
