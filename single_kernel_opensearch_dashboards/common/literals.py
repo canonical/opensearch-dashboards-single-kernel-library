@@ -25,8 +25,8 @@ class OpenSearchDashboardsPaths:
 
 # Snap
 OPENSEARCH_DASHBOARDS_SNAP_REVISIONS = {
-    "x86_64": "155",
-    "aarch64": "156",
+    "x86_64": "287",
+    "aarch64": "286",
 }
 CHARM_KEY = "opensearch-dashboards"
 
