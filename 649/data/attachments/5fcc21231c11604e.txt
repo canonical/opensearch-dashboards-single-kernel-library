@@ -1,0 +1,29 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region  Version  SLA          Timestamp
+testing  concierge-lxd  uk8s/default  3.6.29   unsupported  02:08:30Z
+
+App                        Version  Status   Scale  Charm                      Channel   Rev  Address         Exposed  Message
+opensearch                          error      2/3  opensearch-k8s             2/edge     83  10.152.183.61   no       OCI image pull error: failed to pull and unpack image "ghcr.io/juju/charm-base:ubuntu-24.04": failed to resolve refer...
+opensearch-dashboards-k8s  2.19.7   blocked      3  opensearch-dashboards-k8s              0  10.152.183.170  no       OpenSearch connection is missing. Run `status-detail`: 2 action required; 1 additional statuses.
+self-signed-certificates            active       1  self-signed-certificates   1/stable  729  10.152.183.249  no       
+
+Unit                          Workload  Agent       Address     Ports  Message
+opensearch-dashboards-k8s/0   blocked   executing   10.1.0.157         OpenSearch connection is missing. Run `status-detail`: 2 action required; 1 additional statuses.
+opensearch-dashboards-k8s/1*  blocked   executing   10.1.0.110         OpenSearch connection is missing. Run `status-detail`: 2 action required; 1 additional statuses.
+opensearch-dashboards-k8s/2   blocked   executing   10.1.0.233         OpenSearch connection is missing. Run `status-detail`: 2 action required; 1 additional statuses.
+opensearch/0*                 waiting   allocating  10.1.0.55          agent initialising
+opensearch/1                  error     idle        10.1.0.90          OCI image pull error: failed to pull and unpack image "ghcr.io/juju/charm-base:ubuntu-24.04": failed to resolve refer...
+opensearch/2                  error     idle        10.1.0.17          OCI image pull error: failed to pull and unpack image "ghcr.io/juju/charm-base:ubuntu-24.04": failed to resolve refer...
+self-signed-certificates/0*   active    idle        10.1.0.54          
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+unit-opensearch-dashboards-k8s-1: 02:07:06 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-dashboards-k8s-2: 02:07:06 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-dashboards-k8s-0: 02:07:06 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-0: 02:08:26 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-1: 02:08:26 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+unit-opensearch-2: 02:08:26 ERROR juju.worker.proxyupdater error writing apt proxy config file: open /etc/apt/apt.conf.d/95-juju-proxy-settings: permission denied
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
