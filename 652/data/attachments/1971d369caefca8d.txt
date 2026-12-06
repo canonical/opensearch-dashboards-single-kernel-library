@@ -1,0 +1,35 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.29   unsupported  02:36:01Z
+
+App                       Version  Status   Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active       2  opensearch                2/edge    435  no       
+opensearch-dashboards     2.19.7   blocked      1  opensearch-dashboards                 0  no       OpenSearch connection is missing
+self-signed-certificates           active       1  self-signed-certificates  1/stable  727  no       
+
+Unit                         Workload  Agent      Machine  Public address  Ports     Message
+opensearch-dashboards/0*     blocked   idle       3        10.224.227.220  5601/tcp  OpenSearch connection is missing
+opensearch/0*                active    executing  0        10.224.227.32   9200/tcp  
+opensearch/1                 active    executing  1        10.224.227.166  9200/tcp  
+self-signed-certificates/0*  active    idle       2        10.224.227.201            
+
+Machine  State    Address         Inst id        Base          AZ                              Message
+0        started  10.224.227.32   juju-4a8403-0  ubuntu@24.04  amd64-noble-large-bkzvadthajyy  Running
+1        started  10.224.227.166  juju-4a8403-1  ubuntu@24.04  amd64-noble-large-bkzvadthajyy  Running
+2        started  10.224.227.201  juju-4a8403-2  ubuntu@24.04  amd64-noble-large-bkzvadthajyy  Running
+3        started  10.224.227.220  juju-4a8403-3  ubuntu@24.04  amd64-noble-large-bkzvadthajyy  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:22:37 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 02:22:37 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:22:49 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:22:49 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:23:05 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:23:05 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:23:50 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:23:50 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-1: 02:30:59 ERROR unit.opensearch/1.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
