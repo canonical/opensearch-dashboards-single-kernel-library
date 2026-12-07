@@ -1,0 +1,92 @@
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.123:5601 with password lB0sc0F2iFmfNjyfn1FJ8qtnMELtd0el and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.123:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.123:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.115:5601 with password lB0sc0F2iFmfNjyfn1FJ8qtnMELtd0el and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.115:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.115:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.220:5601 with password lB0sc0F2iFmfNjyfn1FJ8qtnMELtd0el and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.220:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.220:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.51 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.186 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.238 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.29   unsupported  02:31:58Z
+
+App                       Version  Status  Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active      3  opensearch                2/edge    434  no       
+opensearch-dashboards     2.19.7   active      3  opensearch-dashboards                 0  no       
+self-signed-certificates           active      1  self-signed-certificates  1/stable  729  no       
+
+Unit                         Workload  Agent  Machine  Public address  Ports     Message
+opensearch-dashboards/0      active    idle   0        10.0.0.51       5601/tcp  
+opensearch-dashboards/1*     active    idle   1        10.0.0.186      5601/tcp  
+opensearch-dashboards/2      active    idle   2        10.0.0.238      5601/tcp  
+opensearch/0*                active    idle   4        10.0.0.216      9200/tcp  
+opensearch/1                 active    idle   5        10.0.0.130      9200/tcp  
+opensearch/2                 active    idle   6        10.0.0.52       9200/tcp  
+self-signed-certificates/0*  active    idle   3        10.0.0.185                
+
+Machine  State    Address     Inst id        Base          AZ                                  Message
+0        started  10.0.0.51   juju-2d041b-0  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+1        started  10.0.0.186  juju-2d041b-1  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+2        started  10.0.0.238  juju-2d041b-2  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+3        started  10.0.0.185  juju-2d041b-3  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+4        started  10.0.0.216  juju-2d041b-4  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+5        started  10.0.0.130  juju-2d041b-5  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+6        started  10.0.0.52   juju-2d041b-6  ubuntu@24.04  arm64-noble-large-ps7-odhyfngxpcfl  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:01:36 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 02:01:36 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:01:46 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:01:46 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:01:47 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:01:47 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:11:30 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:11:30 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:11:39 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:11:39 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:11:44 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 02:11:44 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:12:03 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:12:03 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-2: 02:17:00 ERROR unit.opensearch/2.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-1: 02:17:08 ERROR unit.opensearch/1.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-2: 02:17:58 ERROR unit.opensearch/2.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:17:59 ERROR unit.opensearch/2.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:06 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:07 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:10 ERROR unit.opensearch/1.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:11 ERROR unit.opensearch/1.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:15 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:16 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:20 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:21 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:26 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:27 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:30 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:30 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:35 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:36 ERROR unit.opensearch/2.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:39 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:40 ERROR unit.opensearch/1.juju-log Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:45 ERROR unit.opensearch/2.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-2: 02:18:46 ERROR unit.opensearch/2.juju-log certificates:8: Failed to update relation TLS info: missing key 'chain'
+unit-opensearch-1: 02:18:48 ERROR unit.opensearch/1.juju-log This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:18:48 ERROR unit.opensearch/1.juju-log This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:18:51 ERROR unit.opensearch/1.juju-log This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:18:51 ERROR unit.opensearch/1.juju-log This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-2: 02:18:53 ERROR unit.opensearch/2.juju-log This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-2: 02:18:53 ERROR unit.opensearch/2.juju-log This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-2: 02:18:56 ERROR unit.opensearch/2.juju-log This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-2: 02:18:56 ERROR unit.opensearch/2.juju-log This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-dashboards-2: 02:25:14 ERROR unit.opensearch-dashboards/2.juju-log restart:2: Hanging, no response from http://10.10.10.220:5601/api/status: HTTPConnectionPool(host='10.10.10.220', port=5601): Read timed out. (read timeout=5).
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
