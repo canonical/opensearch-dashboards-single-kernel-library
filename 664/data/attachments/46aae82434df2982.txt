@@ -1,0 +1,42 @@
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.31   unsupported  02:04:06Z
+
+App                       Version  Status   Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active       3  opensearch                2/edge    435  no       
+opensearch-dashboards     2.19.7   blocked      2  opensearch-dashboards                 0  no       OpenSearch connection is missing
+self-signed-certificates           active       1  self-signed-certificates  1/stable  727  no       
+
+Unit                         Workload     Agent      Machine  Public address  Ports     Message
+opensearch-dashboards/0*     blocked      idle       4        10.32.135.147   5601/tcp  OpenSearch connection is missing
+opensearch-dashboards/1      blocked      idle       5        10.32.135.194   5601/tcp  OpenSearch connection is missing
+opensearch/0*                maintenance  executing  0        10.32.135.226             (install) Installing OpenSearch...
+opensearch/1                 maintenance  executing  1        10.32.135.203             (install) Installing OpenSearch...
+opensearch/2                 maintenance  executing  2        10.32.135.245             (install) Installing OpenSearch...
+self-signed-certificates/0*  active       idle       3        10.32.135.222             
+
+Machine  State    Address        Inst id        Base          AZ                              Message
+0        started  10.32.135.226  juju-261490-0  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+1        started  10.32.135.203  juju-261490-1  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+2        started  10.32.135.245  juju-261490-2  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+3        started  10.32.135.222  juju-261490-3  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+4        started  10.32.135.147  juju-261490-4  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+5        started  10.32.135.194  juju-261490-5  ubuntu@24.04  amd64-noble-large-d6ieiydfmqe6  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 01:49:48 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 01:49:48 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:49:56 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:49:56 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:50:08 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:50:08 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:50:17 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:50:17 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:51:01 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:51:01 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:51:10 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:51:10 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
