@@ -1,0 +1,137 @@
+[32mINFO    [0m integration.ha.test_process_interrupt:test_process_interrupt.py:166 Sending SIGSTOP opensearch-dashboards:['opensearch-dashboards/0', 'opensearch-dashboards/1']...
+[32mINFO    [0m integration.ha.test_process_interrupt:test_process_interrupt.py:183 Waiting for opensearch-dashboards:['opensearch-dashboards/0', 'opensearch-dashboards/1'] to be down...
+[32mINFO    [0m integration.ha.test_process_interrupt:test_process_interrupt.py:205 Waiting a bit, so the process could safely restart...
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch/0 [idle] active: 
+  opensearch/1 [idle] active: 
+  opensearch/2 [idle] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [idle] active: 
+  opensearch-dashboards/1 [idle] active: 
+[32mINFO    [0m integration.ha.test_process_interrupt:test_process_interrupt.py:215 Checking OSD access...
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.76.185.118:5601 with password EeJzXTQutkvjKcPnBHZJ18xI1jRxWomw and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to http://10.76.185.118:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:http://10.76.185.118:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.76.185.86:5601 with password EeJzXTQutkvjKcPnBHZJ18xI1jRxWomw and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to http://10.76.185.86:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:http://10.76.185.86:5601/auth/login
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.31   unsupported  02:14:01Z
+
+App                       Version  Status  Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active      3  opensearch                2/edge    435  no       
+opensearch-dashboards     2.19.7   active      2  opensearch-dashboards                 0  no       
+self-signed-certificates           active      1  self-signed-certificates  1/stable  727  no       
+
+Unit                         Workload  Agent  Machine  Public address  Ports     Message
+opensearch-dashboards/0*     active    idle   4        10.76.185.118   5601/tcp  
+opensearch-dashboards/1      active    idle   5        10.76.185.86    5601/tcp  
+opensearch/0*                active    idle   0        10.76.185.213   9200/tcp  
+opensearch/1                 active    idle   1        10.76.185.246   9200/tcp  
+opensearch/2                 active    idle   2        10.76.185.161   9200/tcp  
+self-signed-certificates/0*  active    idle   3        10.76.185.18              
+
+Machine  State    Address        Inst id        Base          AZ                                  Message
+0        started  10.76.185.213  juju-813c1a-0  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+1        started  10.76.185.246  juju-813c1a-1  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+2        started  10.76.185.161  juju-813c1a-2  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+3        started  10.76.185.18   juju-813c1a-3  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+4        started  10.76.185.118  juju-813c1a-4  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+5        started  10.76.185.86   juju-813c1a-5  ubuntu@24.04  amd64-noble-large-ps5-hmjpm6gvwzpx  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 01:34:09 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 01:34:09 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:34:17 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:34:17 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:34:24 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:34:24 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:34:31 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:34:31 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:34:37 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:34:37 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:34:43 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:34:43 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-2: 01:38:08 ERROR unit.opensearch/2.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-1: 01:38:21 ERROR unit.opensearch/1.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-dashboards-0: 01:56:48 ERROR unit.opensearch-dashboards/0.juju-log Hanging, no response from http://10.76.185.118:5601/api/status: HTTPConnectionPool(host='10.76.185.118', port=5601): Read timed out. (read timeout=5).
+unit-opensearch-0: 01:59:12 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-0: 01:59:12 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-0: 01:59:15 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-0: 01:59:16 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-1: 01:59:19 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.213'] not reachable."
+unit-opensearch-2: 01:59:19 ERROR unit.opensearch/2.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.213'] not reachable."
+unit-opensearch-2: 01:59:40 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=503
+self.response_body={'error': {'root_cause': [{'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}], 'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}, 'status': 503}
+unit-opensearch-1: 01:59:40 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=503
+self.response_body={'error': {'root_cause': [{'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}], 'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}, 'status': 503}
+unit-opensearch-2: 01:59:42 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=503
+self.response_body={'error': {'root_cause': [{'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}], 'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}, 'status': 503}
+unit-opensearch-1: 01:59:43 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=503
+self.response_body={'error': {'root_cause': [{'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}], 'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}, 'status': 503}
+unit-opensearch-2: 01:59:45 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=503
+self.response_body={'error': {'root_cause': [{'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}], 'type': 'security_exception', 'reason': 'OpenSearch Security not initialized for cluster:monitor/health'}, 'status': 503}
+unit-opensearch-dashboards-1: 01:59:47 ERROR unit.opensearch-dashboards/1.juju-log Failed to connect to https://10.76.185.161:9200/_cluster/health
+unit-opensearch-0: 02:01:23 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-0: 02:01:23 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-0: 02:01:25 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-0: 02:01:25 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-1: 02:01:27 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.213'] not reachable."
+unit-opensearch-2: 02:01:27 ERROR unit.opensearch/2.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.213', '10.76.185.246'] not reachable."
+unit-opensearch-2: 02:01:39 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.213'] not reachable."
+unit-opensearch-2: 02:01:40 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.213'] not reachable."
+unit-opensearch-1: 02:01:42 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.213', '10.76.185.161'] not reachable."
+unit-opensearch-0: 02:01:44 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-1: 02:01:44 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.213', '10.76.185.161'] not reachable."
+unit-opensearch-0: 02:01:45 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-2: 02:01:47 ERROR unit.opensearch/2.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.213', '10.76.185.246'] not reachable."
+unit-opensearch-1: 02:01:47 ERROR unit.opensearch/1.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.213', '10.76.185.161'] not reachable."
+unit-opensearch-0: 02:01:48 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-0: 02:01:49 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.161'] not reachable."
+unit-opensearch-dashboards-1: 02:01:53 ERROR unit.opensearch-dashboards/1.juju-log Failed to connect to https://10.76.185.161:9200/_cluster/health
+unit-opensearch-dashboards-1: 02:01:55 ERROR unit.opensearch-dashboards/1.juju-log Failed to connect to https://10.76.185.213:9200/_cluster/health
+unit-opensearch-dashboards-1: 02:01:57 ERROR unit.opensearch-dashboards/1.juju-log Failed to connect to https://10.76.185.246:9200/_cluster/health
+unit-opensearch-2: 02:03:45 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.213'] not reachable."
+unit-opensearch-1: 02:03:46 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.213'] not reachable."
+unit-opensearch-2: 02:03:49 ERROR unit.opensearch/2.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.161:9200 and alternative_hosts: ['10.76.185.246', '10.76.185.213'] not reachable."
+unit-opensearch-1: 02:03:50 ERROR unit.opensearch/1.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.246:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.213'] not reachable."
+unit-opensearch-dashboards-1: 02:04:12 ERROR unit.opensearch-dashboards/1.juju-log Hanging, no response from http://10.76.185.86:5601/api/status: HTTPConnectionPool(host='10.76.185.86', port=5601): Read timed out. (read timeout=5).
+unit-opensearch-0: 02:04:17 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-dashboards-0: 02:04:18 ERROR unit.opensearch-dashboards/0.juju-log Hanging, no response from http://10.76.185.118:5601/api/status: HTTPConnectionPool(host='10.76.185.118', port=5601): Read timed out. (read timeout=5).
+unit-opensearch-0: 02:04:20 ERROR unit.opensearch/0.juju-log HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.76.185.213:9200 and alternative_hosts: ['10.76.185.161', '10.76.185.246'] not reachable."
+unit-opensearch-dashboards-0: 02:11:18 ERROR unit.opensearch-dashboards/0.juju-log Hanging, no response from http://10.76.185.118:5601/api/status: HTTPConnectionPool(host='10.76.185.118', port=5601): Read timed out. (read timeout=5).
+unit-opensearch-dashboards-1: 02:11:39 ERROR unit.opensearch-dashboards/1.juju-log Hanging, no response from http://10.76.185.86:5601/api/status: HTTPConnectionPool(host='10.76.185.86', port=5601): Read timed out. (read timeout=5).
+unit-opensearch-dashboards-1: 02:11:57 ERROR unit.opensearch-dashboards/1.juju-log Hanging, no response from http://10.76.185.86:5601/api/status: HTTPConnectionPool(host='10.76.185.86', port=5601): Read timed out. (read timeout=5).
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
