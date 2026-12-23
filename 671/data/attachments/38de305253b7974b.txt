@@ -1,0 +1,170 @@
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:116 Test access with JWT to http://10.105.149.232:5601/api/status
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:121 Access with JWT successful
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:123 Remove relation of jwt-integrator with opensearch-dashboards
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:126 Remove relation of jwt-integrator with opensearch
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [executing] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [executing] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [idle] active: 
+[32mINFO    [0m juju.model:__init__.py:3254 Waiting for model:
+  opensearch-dashboards/0 [idle] active: 
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:130 Test access with JWT after disabling
+[32mINFO    [0m integration.test_jwt_auth:test_jwt_auth.py:135 Access with JWT failed as expected
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.31   unsupported  02:22:27Z
+
+App                       Version  Status   Scale  Charm                     Channel   Rev  Exposed  Message
+jwt-integrator                     blocked      1  jwt-integrator            1/edge     20  no       no relation for jwt interface
+opensearch                         active       3  opensearch                2/edge    434  no       
+opensearch-dashboards     2.19.7   active       1  opensearch-dashboards                 0  no       
+self-signed-certificates           active       1  self-signed-certificates  1/stable  729  no       
+
+Unit                         Workload  Agent  Machine  Public address  Ports     Message
+jwt-integrator/0*            blocked   idle   0        10.105.149.148            no relation for jwt interface
+opensearch-dashboards/0*     active    idle   5        10.105.149.232  5601/tcp  
+opensearch/0                 active    idle   1        10.105.149.185  9200/tcp  
+opensearch/1*                active    idle   2        10.105.149.101  9200/tcp  
+opensearch/2                 active    idle   3        10.105.149.8    9200/tcp  
+self-signed-certificates/0*  active    idle   4        10.105.149.69             
+
+Machine  State    Address         Inst id        Base          AZ                                  Message
+0        started  10.105.149.148  juju-7cbf9e-0  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+1        started  10.105.149.185  juju-7cbf9e-1  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+2        started  10.105.149.101  juju-7cbf9e-2  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+3        started  10.105.149.8    juju-7cbf9e-3  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+4        started  10.105.149.69   juju-7cbf9e-4  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+5        started  10.105.149.232  juju-7cbf9e-5  ubuntu@24.04  arm64-noble-large-ps7-ecolrly4qjdh  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 02:08:03 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-0: 02:08:03 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:08:08 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 02:08:08 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:08:16 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 02:08:16 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-jwt-integrator-0: 02:08:19 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:19 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:20 ERROR unit.jwt-integrator/0.juju-log status-peers:0: Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:20 ERROR unit.jwt-integrator/0.juju-log status-peers:0: Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:21 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:21 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:22 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:22 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:23 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:08:23 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+machine-4: 02:08:28 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 02:08:28 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:08:29 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 02:08:29 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:09:07 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 02:09:07 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-jwt-integrator-0: 02:12:48 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:12:48 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:12:48 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:12:48 ERROR unit.jwt-integrator/0.juju-log Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:12:49 ERROR unit.jwt-integrator/0.juju-log status-peers:0: Mandatory parameter signing-key is missing
+unit-jwt-integrator-0: 02:12:49 ERROR unit.jwt-integrator/0.juju-log status-peers:0: Mandatory parameter signing-key is missing
+unit-opensearch-2: 02:14:23 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:24 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:25 ERROR unit.opensearch/0.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:26 ERROR unit.opensearch/0.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:28 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:29 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:30 ERROR unit.opensearch/0.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:31 ERROR unit.opensearch/0.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:32 ERROR unit.opensearch/2.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:33 ERROR unit.opensearch/2.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:34 ERROR unit.opensearch/0.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:35 ERROR unit.opensearch/0.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:37 ERROR unit.opensearch/2.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:38 ERROR unit.opensearch/2.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:39 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:40 ERROR unit.opensearch/0.juju-log status-peers:3: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:41 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:42 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:43 ERROR unit.opensearch/0.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-0: 02:14:44 ERROR unit.opensearch/0.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.185:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:45 ERROR unit.opensearch/2.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:47 ERROR unit.opensearch/2.juju-log opensearch-peers:2: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:50 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:51 ERROR unit.opensearch/2.juju-log upgrade-version-a:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:54 ERROR unit.opensearch/2.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:14:55 ERROR unit.opensearch/2.juju-log node-lock-fallback:1: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.105.149.8:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-2: 02:21:08 ERROR unit.opensearch/2.juju-log Uncaught exception while in charm code:
+Traceback (most recent call last):
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/src/charm.py", line 17, in <module>
+    main(OpenSearchVMCharm)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/main.py", line 39, in main
+    return _main.main(charm_class=charm_class, use_juju_for_storage=use_juju_for_storage)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/_main.py", line 527, in main
+    manager.run()
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/_main.py", line 511, in run
+    self._emit()
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/_main.py", line 444, in _emit
+    self._emit_charm_event(self.dispatcher.event_name)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/_main.py", line 488, in _emit_charm_event
+    event_to_emit.emit(*args, **kwargs)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/framework.py", line 338, in emit
+    framework._emit(event)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/framework.py", line 904, in _emit
+    self._reemit(event_path)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/framework.py", line 1032, in _reemit
+    custom_handler(event)
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/events/opensearch.py", line 426, in _on_update_status
+    self.charm.apply_profile_and_restart()
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/charms/base.py", line 247, in apply_profile_and_restart
+    if self.upgrades_manager.in_progress:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/managers/upgrades_base.py", line 142, in in_progress
+    for version in self._unit_workload_container_versions.values()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/managers/upgrades_vm.py", line 193, in _unit_workload_container_versions
+    for server in self.state.sorted_upgrades_units
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/core/state.py", line 330, in sorted_upgrades_units
+    (self.server.unit, *self.upgrade_peer_units),
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/opensearch_single_kernel/core/state.py", line 303, in upgrade_peer_units
+    goals = hookcmds.goal_state().units
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/hookcmds/_other.py", line 95, in goal_state
+    stdout = run('goal-state', '--format=json')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/lib/juju/agents/unit-opensearch-2/charm/venv/lib/python3.12/site-packages/ops/hookcmds/_utils.py", line 69, in run
+    raise Error(returncode=e.returncode, cmd=cmd, stdout=e.stdout, stderr=e.stderr) from None
+ops.hookcmds._utils.Error: command ('goal-state', '--format=json') exited with status 1
+unit-opensearch-2: 02:21:08 ERROR juju.worker.uniter.operation hook "update-status" (via hook dispatching script: dispatch) failed: exit status 1
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
