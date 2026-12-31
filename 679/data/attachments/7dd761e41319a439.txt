@@ -1,0 +1,105 @@
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.107:5601 with password 288VfPXil5okWRFvWrSj9F1JqfXGHtD2 and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.107:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.107:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.131:5601 with password 288VfPXil5okWRFvWrSj9F1JqfXGHtD2 and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.131:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.131:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:510 Attempting to login to 10.10.10.9:5601 with password 288VfPXil5okWRFvWrSj9F1JqfXGHtD2 and path: 
+[32mINFO    [0m integration.helpers:helpers.py:413 Sending external request to https://10.10.10.9:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:416 Got response:<Response [200]> from url:https://10.10.10.9:5601/auth/login
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.169 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.247 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m integration.helpers:helpers.py:313 Accessing prometheus exporter with 10.0.0.163 ip
+[32mINFO    [0m integration.helpers:helpers.py:302 Response of exporter: <Response [200]>
+[32mINFO    [0m pytest_operator.plugin:plugin.py:951 Model status:
+
+Model    Controller     Cloud/Region         Version  SLA          Timestamp
+testing  concierge-lxd  localhost/localhost  3.6.31   unsupported  02:06:12Z
+
+App                       Version  Status  Scale  Charm                     Channel   Rev  Exposed  Message
+opensearch                         active      3  opensearch                2/edge    435  no       
+opensearch-dashboards     2.19.7   active      3  opensearch-dashboards                 0  no       
+self-signed-certificates           active      1  self-signed-certificates  1/stable  727  no       
+
+Unit                         Workload  Agent  Machine  Public address  Ports     Message
+opensearch-dashboards/0*     active    idle   0        10.0.0.169      5601/tcp  
+opensearch-dashboards/1      active    idle   1        10.0.0.247      5601/tcp  
+opensearch-dashboards/2      active    idle   2        10.0.0.163      5601/tcp  
+opensearch/0                 active    idle   4        10.0.0.223      9200/tcp  
+opensearch/1                 active    idle   5        10.0.0.96       9200/tcp  
+opensearch/2*                active    idle   6        10.0.0.127      9200/tcp  
+self-signed-certificates/0*  active    idle   3        10.0.0.149                
+
+Machine  State    Address     Inst id        Base          AZ                              Message
+0        started  10.0.0.169  juju-373834-0  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+1        started  10.0.0.247  juju-373834-1  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+2        started  10.0.0.163  juju-373834-2  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+3        started  10.0.0.149  juju-373834-3  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+4        started  10.0.0.223  juju-373834-4  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+5        started  10.0.0.96   juju-373834-5  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+6        started  10.0.0.127  juju-373834-6  ubuntu@24.04  amd64-noble-large-epqzt5mrbobz  Running
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:957 Juju error logs:
+
+machine-0: 01:53:30 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:53:35 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-1: 01:53:35 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:53:41 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-2: 01:53:41 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:57:51 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-3: 01:57:51 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 01:57:55 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-6: 01:57:55 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:57:58 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-5: 01:57:58 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:58:08 ERROR juju.worker.dependency "lxd-container-provisioner" manifold worker returned unexpected error: container types not yet available
+machine-4: 01:58:08 ERROR juju.worker.dependency "kvm-container-provisioner" manifold worker returned unexpected error: container types not yet available
+unit-opensearch-0: 02:00:22 ERROR unit.opensearch/0.juju-log Missing cluster topology requirements: At least 1 cluster manager nodes and 1 data nodes are required.
+unit-opensearch-0: 02:01:19 ERROR unit.opensearch/0.juju-log certificates:8: This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-0: 02:01:19 ERROR unit.opensearch/0.juju-log certificates:8: This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-0: 02:01:20 ERROR unit.opensearch/0.juju-log certificates:8: This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-0: 02:01:20 ERROR unit.opensearch/0.juju-log certificates:8: This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:01:33 ERROR unit.opensearch/1.juju-log certificates:8: This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:01:33 ERROR unit.opensearch/1.juju-log certificates:8: This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:01:34 ERROR unit.opensearch/1.juju-log certificates:8: This operation (update_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:01:34 ERROR unit.opensearch/1.juju-log certificates:8: This operation (fetch_my_relation_data()) can only be performed by the leader unit
+unit-opensearch-1: 02:02:10 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:11 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:13 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:14 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:16 ERROR unit.opensearch/1.juju-log node-lock-fallback:7: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:17 ERROR unit.opensearch/1.juju-log node-lock-fallback:7: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:19 ERROR unit.opensearch/1.juju-log status-peers:5: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:20 ERROR unit.opensearch/1.juju-log status-peers:5: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:22 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:23 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text='Host 10.10.10.232:9200 and alternative_hosts: [] not reachable.'
+unit-opensearch-1: 02:02:25 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:26 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:29 ERROR unit.opensearch/1.juju-log node-lock-fallback:7: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:29 ERROR unit.opensearch/1.juju-log node-lock-fallback:7: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:32 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:33 ERROR unit.opensearch/1.juju-log opensearch-peers:4: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:36 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+unit-opensearch-1: 02:02:37 ERROR unit.opensearch/1.juju-log opensearch-client:9: HTTP error when checking cluster health: HTTP error self.response_code=None
+self.response_text="Host 10.10.10.232:9200 and alternative_hosts: ['10.10.10.72'] not reachable."
+
+[32mINFO    [0m pytest_operator.plugin:plugin.py:1039 Forgetting model main...
